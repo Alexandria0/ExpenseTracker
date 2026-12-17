@@ -25,5 +25,14 @@ public class ExpenseManager {
         }
         return sum;
     }
+    public static class Statistics{
+        public void displayTotal(double total){
+            System.out.println("Total expenses: " + total);
+        }
+
+        public void displayExpenseCount() {
+            System.out.println("Total number of expenses: " + Expense.getTotalExpenses());
+        }
+    }
 
 }
